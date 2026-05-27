@@ -1,55 +1,58 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>JS & DOM – Exercices</title>
-  <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS & DOM – Exercices</title>
+    <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
 
-  <h1>JS & DOM – Premiers pas</h1>
+    <h1>JS & DOM – Premiers pas</h1>
 
-  <!-- ===== EXERCICE 1 – Télécommande de lampe ===== -->
-  <section class="exo" id="exo1">
-    <h2>Exo 1 – Télécommande de lampe</h2>
-    <div class="ampoule" id="ampoule">💡</div>
-    <button id="btnLampe">On / Off</button>
-  </section>
+    <!-- ===== EXERCICE 1 – Télécommande de lampe ===== -->
+    <section class="exo" id="exo1">
+        <h2>Exo 1 – Télécommande de lampe</h2>
+        <div class="ampoule" id="ampoule">💡</div>
+        <button id="btnLampe">On / Off</button>
+    </section>
 
-  <!-- ===== EXERCICE 2 – Afficheur de mot mystère ===== -->
-  <section class="exo" id="exo2">
-    <h2>Exo 2 – Mot mystère</h2>
-    <input type="password" id="motSecret" placeholder="Tape ton mot secret..." />
-    <button id="btnAfficher">Afficher</button>
-    <p id="resultatMot"></p>
-  </section>
+    <!-- ===== EXERCICE 2 – Afficheur de mot mystère ===== -->
+    <section class="exo" id="exo2">
+        <h2>Exo 2 – Mot mystère</h2>
+        <input type="password" id="motSecret" placeholder="Tape ton mot secret..." />
+        <button id="btnAfficher">Afficher</button>
+        <p id="resultatMot"></p>
+    </section>
 
-  <!-- ===== EXERCICE 3 – Simulateur d'humeur ===== -->
-  <section class="exo" id="exo3">
-    <h2>Exo 3 – Simulateur d'humeur</h2>
-    <div class="humeurs">
-      <button class="btn-humeur" data-humeur="heureux">😄 Heureux</button>
-      <button class="btn-humeur" data-humeur="triste">😢 Triste</button>
-      <button class="btn-humeur" data-humeur="enerve">😤 Énervé</button>
-    </div>
-    <p id="texteHumeur">Choisis une humeur !</p>
-  </section>
+    <!-- ===== EXERCICE 3 – Simulateur d'humeur ===== -->
+    <section class="exo" id="exo3">
+        <h2>Exo 3 – Simulateur d'humeur</h2>
+        <div class="humeurs">
+            <button class="btn-humeur" data-humeur="heureux">😄 Heureux</button>
+            <button class="btn-humeur" data-humeur="triste">😢 Triste</button>
+            <button class="btn-humeur" data-humeur="enerve">😤 Énervé</button>
+        </div>
+        <p id="texteHumeur">Choisis une humeur !</p>
+    </section>
 
-  <!-- ===== EXERCICE 4 – Contrôle de volume ===== -->
-  <section class="exo" id="exo4">
-    <h2>Exo 4 – Contrôle de volume</h2>
-    <input type="range" id="volume" min="0" max="100" value="50" />
-    <p id="affichageVolume">Volume : 50%</p>
-  </section>
+    <!-- ===== EXERCICE 4 – Contrôle de volume ===== -->
+    <section class="exo" id="exo4">
+        <h2>Exo 4 – Contrôle de volume</h2>
+        <input type="range" id="volume" min="0" max="100" value="50" />
+        <p id="affichageVolume">Volume : 50%</p>
+    </section>
 
-  <!-- ===== EXERCICE 5 – Nom d'utilisateur en direct ===== -->
-  <section class="exo" id="exo5">
-    <h2>Exo 5 – Pseudo en direct</h2>
-    <input type="text" id="pseudo" placeholder="Ton pseudo..." />
-    <p id="bienvenue">Bienvenue, <span id="nomAffiche">...</span> !</p>
-  </section>
+    <!-- ===== EXERCICE 5 – Nom d'utilisateur en direct ===== -->
+    <section class="exo" id="exo5">
+        <h2>Exo 5 – Pseudo en direct</h2>
+        <input type="text" id="pseudo" placeholder="Ton pseudo..." />
+        <p id="bienvenue">Bienvenue, <span id="nomAffiche">...</span> !</p>
+    </section>
 
-  <script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
+
 </html>

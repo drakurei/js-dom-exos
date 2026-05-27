@@ -5,8 +5,8 @@ var btnLampe = document.getElementById("btnLampe");
 var ampoule = document.getElementById("ampoule");
 
 // Au clic, on ajoute ou retire la classe "on"
-btnLampe.addEventListener("click", function () {
-  ampoule.classList.toggle("on");
+btnLampe.addEventListener("click", function() {
+    ampoule.classList.toggle("on");
 });
 
 
@@ -17,8 +17,8 @@ var btnAfficher = document.getElementById("btnAfficher");
 var resultatMot = document.getElementById("resultatMot");
 
 // Au clic, on lit la valeur de l'input et on l'affiche dans le paragraphe
-btnAfficher.addEventListener("click", function () {
-  resultatMot.textContent = motSecret.value;
+btnAfficher.addEventListener("click", function() {
+    resultatMot.textContent = motSecret.value;
 });
 
 
@@ -29,18 +29,18 @@ var texteHumeur = document.getElementById("texteHumeur");
 
 // Les messages pour chaque humeur
 var messages = {
-  heureux: "Tu es de bonne humeur, c'est cool ! 😄",
-  triste: "Courage, ça va aller... 😢",
-  enerve: "Respire un grand coup ! 😤",
+    heureux: "Tu es de bonne humeur, c'est cool ! 😄",
+    triste: "Courage, ça va aller... 😢",
+    enerve: "Respire un grand coup ! 😤",
 };
 
 // Pour chaque bouton d'humeur, on écoute le clic
-boutons.forEach(function (btn) {
-  btn.addEventListener("click", function () {
-    // On lit l'humeur stockée dans data-humeur
-    var humeur = btn.dataset.humeur;
-    texteHumeur.textContent = messages[humeur];
-  });
+boutons.forEach(function(btn) {
+    btn.addEventListener("click", function() {
+        // On lit l'humeur stockée dans data-humeur
+        var humeur = btn.dataset.humeur;
+        texteHumeur.textContent = messages[humeur];
+    });
 });
 
 
@@ -50,8 +50,8 @@ var volume = document.getElementById("volume");
 var affichageVolume = document.getElementById("affichageVolume");
 
 // À chaque mouvement du curseur, on met à jour le texte
-volume.addEventListener("input", function () {
-  affichageVolume.textContent = "Volume : " + volume.value + "%";
+volume.addEventListener("input", function() {
+    affichageVolume.textContent = "Volume : " + volume.value + "%";
 });
 
 
@@ -61,11 +61,11 @@ var pseudo = document.getElementById("pseudo");
 var nomAffiche = document.getElementById("nomAffiche");
 
 // À chaque frappe dans le champ, on met à jour le nom affiché
-pseudo.addEventListener("input", function () {
-  // Si le champ est vide on remet les points de suspension
-  if (pseudo.value === "") {
-    nomAffiche.textContent = "...";
-  } else {
-    nomAffiche.textContent = pseudo.value;
-  }
+pseudo.addEventListener("input", function() {
+    // Si le champ est vide on remet les points de suspension
+    if (pseudo.value === "") {
+        nomAffiche.textContent = "...";
+    } else {
+        nomAffiche.textContent = pseudo.value;
+    }
 });
